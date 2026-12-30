@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"poderes","version":"0.1.0","name":"Poderes Elementais","environment":"*",
+"entrypoints":{"main":["poderes.Poderes"]},
+"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.1","java":">=21","fabric-api":"*"}}

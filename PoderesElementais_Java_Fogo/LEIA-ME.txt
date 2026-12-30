@@ -1,0 +1,12 @@
+COMO GERAR O .JAR
+1. Extraia o zip no computador.
+2. Entre em github.com, crie uma conta e um repositório novo.
+3. No repositório: "uploading an existing file". Arraste a pasta "src" e os arquivos build.gradle e settings.gradle. Clique em "Commit changes".
+4. "Add file" > "Create new file". No nome, digite: .github/workflows/build.yml
+   Cole o conteúdo do arquivo build.yml (abra com o Bloco de Notas) e clique em "Commit changes".
+5. Aba "Actions": espere ficar verde, abra a execução e baixe "mod-jar".
+6. Extraia. Coloque o poderes-elementais-0.1.0.jar (o sem "sources") na pasta mods.
+
+PARA JOGAR
+Minecraft Java 1.21.1 + Fabric Loader + Fabric API.
+Os itens ficam na aba Combate do criativo. Segure o botão direito para carregar e solte.
